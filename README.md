@@ -1,5 +1,5 @@
-🛫 Airline Flights Data Analysis (SQL Project)
-📌 Project Overview
+ # 🛫 Airline Flights Data Analysis (SQL Project)
+ # 📌 Project Overview
 
 This project analyzes airline flight data using SQL Server (MSSQL).
 The dataset contains ~300k rows of flight information including airline, routes, class, duration, stops, price, and booking window.
@@ -14,7 +14,7 @@ Impact of class, stops, and booking window on ticket prices
 
 Revenue optimization strategies for airlines
 
-📂 Dataset
+# 📂 Dataset
 
 File: airlines_flights_data.csv
 
@@ -42,8 +42,8 @@ Columns:
 
 💵 price – Ticket price
 
-🔍 Analysis Performed
-✈️ Airline Analysis
+# 🔍 Analysis Performed
+# ✈️ Airline Analysis
 
 Average ticket price by airline
 
@@ -51,29 +51,29 @@ Airline with maximum flights
 
 Airlines operating both Economy & Business
 
-🌍 Route Analysis
+# 🌍 Route Analysis
 
 Most popular routes (highest number of flights)
 
 Most expensive routes on average
 
-💺 Class & Pricing
+# 💺 Class & Pricing
 
 Price difference between Economy vs Business class
 
 Airline-wise comparison of Business/Economy pricing
 
-⏳ Stops & Duration
+# ⏳ Stops & Duration
 
 Effect of non-stop vs 1-stop flights on pricing
 
 Average flight duration by airline
 
-📅 Booking Window Analysis
+# 📅 Booking Window Analysis
 
 Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ days)
 
-📊 Key Insights
+# 📊 Key Insights
 
 🥇 Vistara has the highest average ticket price.
 
@@ -87,7 +87,7 @@ Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ 
 
 🌍 Routes like Delhi → Mumbai and Bangalore → Delhi are the busiest.
 
-🛠 Tools & Technologies
+# 🛠 Tools & Technologies
 
 🗄 SQL Server (MSSQL) – Data analysis & querying
 
@@ -95,7 +95,7 @@ Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ 
 
 📊 Excel / Power BI (optional) – For visualization
 
-📌 How to Run the Project
+# 📌 How to Run the Project
 
 Clone this repository
 
@@ -109,7 +109,7 @@ Run the SQL scripts provided in analysis_queries.sql.
 
 Check results in your SQL environment.
 
-📑 Files in Repository
+# 📑 Files in Repository
 
 📂 airlines_flights_data.csv → Dataset
 
@@ -119,7 +119,7 @@ Check results in your SQL environment.
 
 📝 README.md → Project documentation (this file)
 
-🚀 Future Work
+# 🚀 Future Work
 
 📊 Create interactive Power BI Dashboard.
 
@@ -127,7 +127,7 @@ Check results in your SQL environment.
 
 🤖 Apply machine learning models to predict flight prices.
 
-✍️ Author
+# ✍️ Author
 
 👤 Pritish Tiwari
 📧 your.email@example.com
