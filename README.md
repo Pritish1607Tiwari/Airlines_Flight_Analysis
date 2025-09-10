@@ -43,7 +43,7 @@ Columns:
 💵 price – Ticket price
 
 🔍 Analysis Performed
-1. Airline Analysis
+✈️ Airline Analysis
 
 Average ticket price by airline
 
@@ -51,25 +51,25 @@ Airline with maximum flights
 
 Airlines operating both Economy & Business
 
-2. Route Analysis
+🌍 Route Analysis
 
 Most popular routes (highest number of flights)
 
 Most expensive routes on average
 
-3. Class & Pricing
+💺 Class & Pricing
 
 Price difference between Economy vs Business class
 
 Airline-wise comparison of Business/Economy pricing
 
-4. Stops & Duration
+⏳ Stops & Duration
 
 Effect of non-stop vs 1-stop flights on pricing
 
 Average flight duration by airline
 
-5. Booking Window Analysis
+📅 Booking Window Analysis
 
 Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ days)
 
@@ -99,7 +99,8 @@ Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ 
 
 Clone this repository
 
-git clone https://github.com/Pritish1607Tiwari/Airlines_Flight_Analysis.git
+git clone https://github.com/your-username/Airline-SQL-Analysis.git
+cd Airline-SQL-Analysis
 
 
 Import the dataset (airlines_flights_data.csv) into SQL Server / MySQL Workbench.
@@ -129,6 +130,6 @@ Check results in your SQL environment.
 ✍️ Author
 
 👤 Pritish Tiwari
-📧 pritish1607tiwari@gmail.com
+📧 your.email@example.com
 
-🔗 Linkedin - linkedin.com/in/pritishtiwari
+🔗 LinkedIn Profile
