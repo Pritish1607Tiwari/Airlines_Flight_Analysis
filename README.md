@@ -99,8 +99,7 @@ Cheapest booking window (0–3 days, 4–7 days, 8–14 days, 15–30 days, 30+ 
 
 Clone this repository
 
-git clone https://github.com/your-username/Airline-SQL-Analysis.git
-cd Airline-SQL-Analysis
+git clone https://github.com/Pritish1607Tiwari/Airlines_Flight_Analysis.git
 
 
 Import the dataset (airlines_flights_data.csv) into SQL Server / MySQL Workbench.
@@ -130,6 +129,6 @@ Check results in your SQL environment.
 # ✍️ Author
 
 👤 Pritish Tiwari
-📧 your.email@example.com
+📧 pritish1607tiwari@gmail.com
 
-🔗 LinkedIn Profile
+🔗 linkedin.com/in/pritishtiwari
